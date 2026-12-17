@@ -1,12 +1,6 @@
-SENDER CODEE
+SENDER CODE
 
-
-
-
-
-
-/*
- * LoRa SENDER - ESP32 + SX1278 (Ra-02)
+a SENDER - ESP32 + SX1278 (Ra-02)
  * Sensors: DHT11 (ambient temp + humidity), DS18B20 (body temp),
  *          MPU6050 (motion + behavior), NEO-6M (GPS)
  *
@@ -486,9 +480,9 @@ RECIEVER CODEEE
  */
 
 // ---------- Blynk config ----------
-#define BLYNK_TEMPLATE_ID   "TMPL6oJPFMTUL"
+#define BLYNK_TEMPLATE_ID   "xxxxxxxx"
 #define BLYNK_TEMPLATE_NAME "CATTLE MONITOR"
-#define BLYNK_AUTH_TOKEN    "0A02ekmylTtaHySs7GI-8gaDQLE2EVNq"
+#define BLYNK_AUTH_TOKEN    "xxxxxxxx"
 
 #include <SPI.h>
 #include <LoRa.h>
@@ -499,7 +493,7 @@ RECIEVER CODEEE
 
 // ---------- WiFi (phone hotspot, 2.4 GHz) ----------
 char ssid[] = "Redmi 14C";
-char pass[] = "1234567890";
+char pass[] = "xxxxxxx";
 
 // ---------- LoRa pins (NodeMCU) ----------
 #define LORA_NSS   15   // D8
